@@ -1,0 +1,7 @@
+var language = "lox";
+print(language);
+class People{
+launch(){
+print("Hello, \n World!");
+}
+}
